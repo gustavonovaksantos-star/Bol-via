@@ -1,0 +1,63 @@
+.titulo{
+    text-align: center;
+    font-size: 50px;
+    color: #FF0000;
+    background-color: #FFFF00;
+}
+.descricao{
+    text-align: center;
+    font-size: 30px;
+    color: #000000;
+}
+body{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV0LcLMC1BU4yAapdETydBdsO5tjBkpbFPd4NV66eM7Ds7NyNH7_70xtTU&s=10');
+    background-size: cover;
+    background-position: center;
+}
+.imagem{
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+}
+a{
+    color: #0000FF;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+.copyright{
+    text-align: center;
+    font-size: 30px;
+    color: #000000;
+    background-color: #FFFF00;
+}
+.pontos{
+    font-size: 20px;
+    color: #000000;
+    background-color: #FFFF00;
+}
+.imagens{
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+    border-radius: 10px;
+    img{
+        display: block;
+        margin: 0 auto;
+        width: 100%;
+        height: auto;
+    }
+    background-color: #FFFF00;
+    text-align: center;
+}
+.description{
+    text-align: center;
+    font-size: 30px;
+    color: #000000;
+}
+.historia{
+    text-align: center;
+    font-size: 20px;
+    color: #000000;
+    background-color: #FFFF00;
+}
